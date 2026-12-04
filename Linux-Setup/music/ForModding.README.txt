@@ -1,0 +1,3 @@
+Delete and add tracks at will... game will read .mp3's and .ogg's natively and track them
+
+WARNING: Do not add single tracks that run over 9 minutes, it will crash the game lol

@@ -1,0 +1,4 @@
+debug_log.txt
+unlock_all.txt
+*.log
+.DS_Store
