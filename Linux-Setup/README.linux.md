@@ -2,9 +2,14 @@
 
 **v1.0.0, Monolith Build**
 
-A retro-flavored falling-block puzzle game with CRT filters, combo
-chains, and an unlockable skin vault. This is the **first game ever
-built in Monolith**, made by **MaynGames / 666mayn**.
+A retro flavored tetris-inspired game with CRT filters, combo
+chains, and an unlockable skin vault. SoBlock is a **standalone demo game
+built with Monolith**, made to show what Monolith can produce. It is not a
+commercial release. Created by **MaynGames / 666mayn**.
+
+## How it was made
+
+SoBlock was written by a human with AI auditing through Monolith.
 
 ## About the game
 
@@ -26,25 +31,16 @@ Stack the falling pieces, clear lines, and chase a high score on a
   and the game picks them up automatically.
   *Warning: don't add single tracks longer than 9 minutes, or the game
   may crash.*
-- **Discord Rich Presence** support.
+- **Discord Rich Presence** support (Windows only).
 
 ## Running it
 
-**Windows:** run `SoBlockSetup.exe`, or extract the build and run `SoBlock.exe`
-(keep the `.dll` files next to it).
-
-**Linux:**
-1. Install [LÖVE](https://love2d.org) **12.0** (the same version the game was built with).
-2. Keep `SoBlock.love` and the `music/` folder together in one folder.
-3. Run `love SoBlock.love`.
-
-If you use an AppImage build: `chmod +x SoBlock-x86_64.AppImage`, then run it.
-If it won't start, install `libfuse2` or run it with `--appimage-extract-and-run`.
-Discord Rich Presence is Windows-only and is skipped automatically on Linux.
+Run `SoBlockSetup.exe` and follow the installer. Put your own `.mp3` or `.ogg`
+tracks in the game's `music/` folder if you want background music.
 
 ## Built with
 
-Made in **Monolith** by **MaynGames / 666mayn**. The build bundles the
+Made in **Monolith** by **MaynGames / 666mayn**. The builds bundle the
 LÖVE runtime and other third-party libraries, which stay under their own
 licenses.
 
@@ -56,4 +52,4 @@ it or any derivative. See [LICENSE](LICENSE) for the full terms.
 
 ---
 
-© 2026 MaynGames (666mayn)
+(c) 2026 MaynGames (666mayn)

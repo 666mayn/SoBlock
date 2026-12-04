@@ -2,9 +2,14 @@
 
 **v1.0.0, Monolith Build**
 
-A retro-flavored falling-block puzzle game with CRT filters, combo
-chains, and an unlockable skin vault. This is the **first game ever
-built in Monolith**, made by **MaynGames / 666mayn**.
+A retro flavored tetris-inspired game with CRT filters, combo
+chains, and an unlockable skin vault. SoBlock is a **standalone demo game
+built with Monolith**, made to show what Monolith can produce. It is not a
+commercial release. Created by **MaynGames / 666mayn**.
+
+## How it was made
+
+SoBlock was written by a human with AI auditing through Monolith.
 
 ## About the game
 
@@ -26,16 +31,16 @@ Stack the falling pieces, clear lines, and chase a high score on a
   and the game picks them up automatically.
   *Warning: don't add single tracks longer than 9 minutes, or the game
   may crash.*
-- **Discord Rich Presence** support.
+- **Discord Rich Presence** support (Windows only).
 
 ## Running it
 
-1. Extract the whole folder (keep all the `.dll` files next to the exe).
-2. Run `SoBlock.exe` (Windows).
+Run `SoBlockSetup.exe` and follow the installer. Put your own `.mp3` or `.ogg`
+tracks in the game's `music/` folder if you want background music.
 
 ## Built with
 
-Made in **Monolith** by **MaynGames / 666mayn**. The build bundles the
+Made in **Monolith** by **MaynGames / 666mayn**. The builds bundle the
 LÖVE runtime and other third-party libraries, which stay under their own
 licenses.
 
@@ -47,4 +52,4 @@ it or any derivative. See [LICENSE](LICENSE) for the full terms.
 
 ---
 
-© 2026 MaynGames (666mayn)
+(c) 2026 MaynGames (666mayn)
